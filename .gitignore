@@ -1,0 +1,9 @@
+# ANSYS working files
+*_files/
+*.wbpj.lock
+*.cas
+*.cas.h5
+*.dat
+*.dat.h5
+.DS_Store
+Thumbs.db

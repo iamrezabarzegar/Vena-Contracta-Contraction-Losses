@@ -19,7 +19,7 @@ A CFD study for Fluid Mechanics II: steady turbulent water flow through a sharp-
 
 ![Velocity magnitude on the symmetry plane around the step, showing the jet contracting downstream of the sharp edge](docs/images/velocity-at-the-step.png)
 
-![Pathlines from the inlet colored by velocity, with small recirculation zones at the corner of the step and behind the edge](docs/images/pathlines.png)
+![Pathlines from the inlet colored by velocity, with small recirculation zones in the outer corners of the step face](docs/images/pathlines.png)
 
 ## Contraction loss
 
